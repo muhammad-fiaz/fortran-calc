@@ -1,0 +1,26 @@
+{
+  "files.associations": {
+    "*.f90": "fortran",
+    "*.f95": "fortran",
+    "*.f03": "fortran",
+    "*.f08": "fortran"
+  },
+
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.formatOnSave": false,
+
+  "fortran-linter-gfortran.enable": true,
+  "fortran-linter-gfortran.gfortranExecutablePath": "gfortran",
+  "fortran-linter-gfortran.flags": [
+    "-Wall",
+    "-Wextra",
+    "-Wimplicit-interface",
+    "-Wsurprising",
+    "-fcheck=all",
+    "-std=f2018"
+  ],
+
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true
+}
