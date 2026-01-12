@@ -57,9 +57,17 @@ sudo pacman -S gcc-fortran make
 brew install gcc make
 ```
 
-## Building
 
-### Windows (PowerShell)
+## Installation
+
+```bash
+git clone https://github.com/muhammad-fiaz/fortran-calc.git
+cd fortran-calc
+```
+
+### Building
+
+#### Windows (PowerShell)
 
 ```powershell
 .\build.ps1
@@ -71,7 +79,7 @@ mkdir bin
 gfortran -O2 -Wall -o bin/fcalc.exe src/fcalc.f90
 ```
 
-### Linux/macOS
+#### Linux/macOS
 
 ```bash
 chmod +x build.sh
