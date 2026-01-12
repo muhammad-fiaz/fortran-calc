@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+bin/
+*.o
+*.mod
+*.exe
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test files
+test.f90
