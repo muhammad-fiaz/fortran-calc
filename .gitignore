@@ -17,3 +17,5 @@ Thumbs.db
 
 # Test files
 test.f90
+config.bat
+node_modules
