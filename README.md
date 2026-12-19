@@ -1,4 +1,5 @@
 # fortran-calc
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 A command-line mathematical expression evaluator written in modern Fortran.
 
@@ -7,36 +8,36 @@ A command-line mathematical expression evaluator written in modern Fortran.
 ### Windows (MSYS2)
 
 1. **Install MSYS2**
-   - Download from [msys2.org](https://www.msys2.org/)
-   - Run the installer and follow the setup
+ - Download from [msys2.org](https://www.msys2.org/)
+ - Run the installer and follow the setup
 
 2. **Install gfortran**
 
-   Open MSYS2 MINGW64 terminal and run:
-   ```bash
-   pacman -S mingw-w64-x86_64-gcc-fortran
-   ```
+ Open MSYS2 MINGW64 terminal and run:
+ ```bash
+ pacman -S mingw-w64-x86_64-gcc-fortran
+ ```
 
 3. **Add to PATH**
 
-   Add the MSYS2 bin folder to your Windows PATH environment variable:
-   ```
-   C:\msys64\mingw64\bin
-   ```
-   (Adjust if you installed MSYS2 to a different location)
+ Add the MSYS2 bin folder to your Windows PATH environment variable:
+ ```
+ C:\msys64\mingw64\bin
+ ```
+ (Adjust if you installed MSYS2 to a different location)
 
 4. **Verify installation**
 
-   Open a **new** Command Prompt or PowerShell and run:
-   ```bash
-   gfortran --version
-   ```
+ Open a **new** Command Prompt or PowerShell and run:
+ ```bash
+ gfortran --version
+ ```
 
-   You should see output like:
-   ```
-   GNU Fortran (Rev9, Built by MSYS2 project) 15.x.x
-   Copyright (C) 2025 Free Software Foundation, Inc.
-   ```
+ You should see output like:
+ ```
+ GNU Fortran (Rev9, Built by MSYS2 project) 15.x.x
+ Copyright (C) 2025 Free Software Foundation, Inc.
+ ```
 
 ### Linux
 
@@ -56,7 +57,6 @@ sudo pacman -S gcc-fortran make
 ```bash
 brew install gcc make
 ```
-
 
 ## Installation
 
@@ -180,3 +180,7 @@ make test
 ## License
 
 MIT License - see [LICENSE](LICENSE)
+
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).
